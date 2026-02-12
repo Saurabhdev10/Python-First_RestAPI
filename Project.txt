@@ -1,0 +1,54 @@
+Flask Employee API Setup Guide
+
+Create Project Folder
+
+mkdir flask_employee_api
+cd flask_employee_api
+
+Create Virtual Environment
+
+python -m venv venv
+
+Activate Virtual Environment
+
+Windows:
+venv\Scripts\activate
+
+Mac/Linux:
+source venv/bin/activate
+
+Install Required Packages
+
+pip install flask flask-mysqldb flask-cors
+
+Verify Installed Packages
+
+pip freeze
+
+(Optional) Save dependencies:
+pip freeze > requirements.txt
+----------------------------------------------------------------------------------------------
+Suggested Project Structure
+
+flask_employee_api/
+│
+├── app.py
+├── config.py
+├── requirements.txt
+├── venv/
+------------------------------These operation we need to perform in Sql Database--------------
+Create MySQL Database
+CREATE DATABASE pythonEmployee;
+Use Database
+USE pythonEmployee;
+Create Employee Table
+CREATE TABLE employees (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    department VARCHAR(100),
+    salary DECIMAL(10,2)
+);
+
+
+
